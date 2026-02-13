@@ -6,20 +6,22 @@ import Dropdown from "./dropdownComponent";
 import Dropdown2 from "./dropdownComponent2";
 import Dropdown3 from "./dropdownComponent3";
 
+
 export default function Home() {
   return (
+    
     <main>
       <div>
         <section>
-          <h1>Free Image to PDF Converter</h1>
+          <h1>100% Free Image to PDF Converter</h1>
         </section>
       </div>
 
       <div>
         <section>
           <p>
-            I have gotten fed up with the bait and switch tactic of every single
-            converter I have found on the web.
+            I have gotten fed up with the bait and switch tactic of most 
+            converters I have found on the web.
           </p>
           <p>
             It's always either one free conversion or a conversion which is said
@@ -45,7 +47,8 @@ export default function Home() {
       <div className="converterContainer">
         <ImageToPdf></ImageToPdf>
       </div>
-      <div>
+      <div className="faq">
+        <button><a href="mailto:nachooisgood@gmail.com" target="blank">Send me feedback and ideas of how I could make this service more useful.</a></button>
         <h3>FAQ - Frequently Asked Questions</h3>
         <div className="dropdownholder">
           <Dropdown></Dropdown>

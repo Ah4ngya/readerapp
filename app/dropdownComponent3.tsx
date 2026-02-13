@@ -4,18 +4,19 @@ const Dropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div style={{ maxWidth: '400px', border: '1px solid #ddd', borderRadius: '8px' }}>
+    <div style={{ maxWidth: '100%', border: '1px solid #ddd', borderRadius: '8px' }}>
       <button 
         onClick={() => setIsOpen(!isOpen)}
         style={{
           width: '100%',
           padding: '15px',
           display: 'flex',
-          justifyContent: 'space-between',
           background: '#000000',
           border: 'none',
           cursor: 'pointer',
-          fontWeight: 'bold'
+          fontWeight: 'bold',
+          color: 'white',
+          fontSize: '20px'
         }}
       >
         Is it free?
