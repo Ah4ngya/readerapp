@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ah4ngya-pdf.xyz/sitemap.xml
